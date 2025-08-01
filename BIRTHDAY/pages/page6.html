@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://fonts.googleapis.com/css?family=Comfortaa' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+	<title>Happy Birthday</title>
+</head>
+<body>
+	<script type="text/javascript" src="script.js"></script>
+        <div class="container">
+            <p>
+                Each card has one song and a quote for you. You can only choose one.<br/>
+                So, choose carefully baby...
+            </p>
+            <div class="card-container">
+                <div class="card" onclick="cardSelected(this)" style="background-color:  #3385ff; height: 400px; width: 280px">
+                    <h2>
+                        I LOVE YOU
+                    </h2>
+                    <p>
+                    	तेरे प्यार की गहराई में इतना खो गया हूँ कि अब खुद को ढूँढना भी नहीं चाहता।
+                    	<audio controls style="margin-top: 50px">
+                    		<source src="/asserts/audio/Pehle bhi main Audio.mp3" type="audio/mpeg">
+                    	</audio>
+                    </p>
+                    <font>
+                        💙
+                    </font>
+                </div>
+                <div class="card" onclick="cardSelected(this)" style="background-color: #00ff00; height: 400px; width: 280px">
+                    <h2>
+                        I LOVE YOU
+                    </h2>
+                    <p>
+                    	നീ എന്നിൽ നിന്നാലും, എന്റെ ഹൃദയം നിന്നിലായിരിക്കും.
+                    	<audio controls style="margin-top: 50px">
+                    		<source src="/asserts/audio/ariyathe songs.mp3" type="audio/mpeg">
+                    	</audio>
+                    </p>
+                    <font>
+                        💚
+                    </font>
+                </div>
+                <div class="card" onclick="cardSelected(this)" style="background-color:#ff471a; height: 400px; width: 280px">
+                   <h2>
+                        I LOVE YOU
+                    </h2>
+                    <p>
+                    	Every moment without you is a moment of eternity.
+                    	<audio controls style="margin-top: 50px">
+                    		<source src="/asserts/audio/Love Like you song.mp3" type="audio/mpeg">
+                    	</audio>
+                    </p>
+                    <font>
+                        ❤️
+                    </font>
+                </div>
+            </div>
+        </div>
+    </section>
+      <div style="text-align: center;">
+  	<h2>Question 4: How many days has it been since our relationship began?</h2>
+  <form id="quizForm">
+    <input type="radio" id="a" name="answer" value="park"><label for="a">647 days.</label><br>
+    <input type="radio" id="b" name="answer" value="cafe"><label for="b">668 days.</label><br>
+    <input type="radio" id="c" name="answer" value="beach"><label for="c">643 days.</label><br><br>
+    <button type="submit" id="btn-submit">Submit</button>
+    <p id="feedback"></p>
+  </form>
+  </div>
+  <script>
+  document.getElementById("quizForm").addEventListener("submit", function(e) {
+    e.preventDefault();  // Stop the default form submission
+    const choice = document.querySelector('input[name="answer"]:checked');
+
+    if (!choice) {
+      document.getElementById("feedback").textContent = "Please select an answer!";
+      return;
+    }
+
+    if (choice.id === "a") {
+      window.location.href = "Page7.html";
+    } else {
+      document.getElementById("feedback").textContent = "Oops, try again!";
+    }
+  });
+</script>
+
+</body>
+</html>
